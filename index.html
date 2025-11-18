@@ -1,0 +1,61 @@
+<center>
+ <title>KARPOMMERBENHEIMS 888 TOP-SEKRET</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        h1 {
+            color: #c40000;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 350px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Allahu Akbar</h1>
+
+    <div class="card">
+        <p><a href="https://youtu.be/gVQzCR5h4Y8?si=h6nSLeZE7F_rXDYo">ถ้าคุณไม่อยากตาย กดที่นี่</a></p>
+    </div>
+<h2>ระเบิดจะทำงานใน</h2>
+    <div id="timer">00:00</div>
+
+    <audio id="beep">
+        <source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+
+    <script>
+        let time = 30; // ตั้งเวลาเป็นวินาที เช่น 30 = 30 วินาที
+
+        function updateTimer() {
+            let minutes = Math.floor(time / 60);
+            let seconds = time % 60;
+
+            minutes = minutes < 10 ? "0" + minutes : minutes;
+            seconds = seconds < 10 ? "0" + seconds : seconds;
+
+            document.getElementById("timer").innerHTML = `${minutes}:${seconds}`;
+
+            // เล่นเสียงเตือนทุกวินาที
+            document.getElementById("beep").play();
+
+            if (time > 0) {
+                time--;
+            } else {
+                clearInterval(count);
+                document.getElementById("timer").innerHTML = "หมดเวลา!";
+            }
+        }
+
+        const count = setInterval(updateTimer, 1000);
+    </script>
+    </center>
+</body>
